@@ -1,0 +1,6 @@
+{
+  "name": "Hành trình phát triển kỹ năng số",
+  "description": "Portfolio cá nhân của Nguyễn Ngọc Minh Châu (VNU-ULIS) cho môn Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
